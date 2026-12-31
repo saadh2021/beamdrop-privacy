@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>BeamDrop Privacy Policy</title>
-<meta name="description" content="Your files travel directly between your own devices on your local network and are never uploaded. Anonymous usage numbers are shared only if you say yes.">
+<meta name="description" content="Your files travel directly between your own devices on your local network and are never uploaded. BeamDrop counts how the app is used; you can turn that off in Settings.">
 <!--
-  This page describes the app as built in December 2026 (version 1.0.2, build 6: free, no purchases,
-  optional anonymous usage numbers through Firebase Analytics, off until the user says yes).
+  This page describes the app as built in December 2026 (version 1.0.4: free, no purchases, usage
+  numbers through Firebase Analytics, on unless the user turns them off in Settings; feedback the user
+  chooses to send, through Cloud Firestore).
   If the app ever starts collecting anything (analytics, crash reports, cloud share links), or gains a
   purchase, this page must be updated BEFORE that version is released.
 -->
@@ -43,36 +44,52 @@
 <body>
 <main>
   <h1>BeamDrop Privacy Policy</h1>
-  <p class="updated">Last updated: 23 December 2026</p>
+  <p class="updated">Last updated: 30 December 2026</p>
 
   <div class="summary">
     <p><strong>The short version.</strong> BeamDrop moves files between your headset and your own phone or computer over your local Wi-Fi network. Your files go directly from one of your devices to the other.</p>
     <p>We, OrderECM LTD, never receive your files or your file names. BeamDrop has no account and no advertising.</p>
-    <p>BeamDrop asks once whether you want to share anonymous usage numbers to help us improve it. If you say no, or do not answer, nothing is sent. You can change your answer at any time in Settings.</p>
+    <p>BeamDrop counts how the app is used, for example which screens are opened and whether transfers finish, to help us improve it. This is on when you install or update BeamDrop; nothing in the app asks first. You can turn it off at any time in Settings.</p>
+    <p>If you choose to send us feedback, we receive what you write.</p>
   </div>
 
   <h2>Who we are</h2>
   <p>BeamDrop is made by OrderECM LTD, a company based in the United Kingdom ("we", "us"). You can reach us at <a href="mailto:sales@orderecm.com">sales@orderecm.com</a>.</p>
 
   <h2>What we collect</h2>
-  <p><strong>Nothing, unless you choose to share anonymous usage numbers.</strong> The first time you open BeamDrop it asks "Help improve BeamDrop?". Until you select "Yes, share", BeamDrop sends no usage data, no identifiers and nothing else to us or to anyone. We run no servers that BeamDrop talks to.</p>
-  <p><strong>Never, whatever you choose:</strong> your files, their names, their contents or their exact sizes; the folders they are in; the address BeamDrop shows; the names of your phones and computers; anything you type or send as text.</p>
+  <p><strong>Usage numbers, unless you turn them off.</strong> From version 1.0.4, BeamDrop sends the counts described below from the first time you open it, until you turn off "Share anonymous usage numbers" in Settings. This is also so after an update from an earlier version, if you never answered that version's question. If you selected "No thanks" when an earlier version asked, they stay off.</p>
+  <p>Version 1.0.2 sends them only if you selected "Yes, share", and earlier versions send none.</p>
+  <p><strong>Feedback, only if you send it.</strong> From version 1.0.4 you can write to us from the rating request. See "Feedback you send us" below.</p>
+  <p><strong>Never:</strong> your files, their names, their contents or their exact sizes; the folders they are in; the address BeamDrop shows; the names of your phones and computers; text you transfer with BeamDrop. The only words we receive are those you write in the feedback box and send.</p>
 
-  <h2>Anonymous usage numbers (only if you say yes)</h2>
-  <p>If you select "Yes, share", BeamDrop counts how the app is used, so we can see where people get stuck and what to improve. It counts:</p>
+  <h2>Usage numbers</h2>
+  <p>BeamDrop counts how the app is used, so we can see where people get stuck and what to improve. It counts:</p>
   <ul>
-    <li>which screen was opened (Home, Receive, Send, Files, Settings, "See every folder"), and that you said yes to sharing these numbers;</li>
-    <li>the steps of a transfer: a session ready, stopped, or ended by itself; a phone or computer asking to connect, Accept or Decline, or a remembered device coming back; a transfer started, paused because Wi-Fi dropped, carried on, finished or stopped. With a transfer go its direction, the broad kind of file (video, picture, sound or other, worked out on your headset from the ending of the file's name), a rough size band (for example "under 100 MB") and a rough time band (for example "under 1 minute");</li>
+    <li>which screen was opened (Home, Receive, Send, Files, Settings, "See every folder"), and that you turned these numbers on;</li>
+    <li>the steps of a transfer: a session ready, stopped, or ended by itself; a phone or computer asking to connect, Accept or Decline, or a remembered device coming back; a transfer started, paused, carried on, finished or stopped. With a transfer go a random number made for that one transfer, so its steps can be counted together, its direction, the broad kind of file (video, picture, sound or other, worked out on your headset from the ending of the file's name), a rough size band (for example "under 100 MB") and a rough time band (for example "under 1 minute");</li>
+    <li>with those steps: the type of the other device and its browser (for example "iPhone" and "Safari", never its name, model or version), roughly how long the step took (for example "under 30 seconds"), whether a file from the headset was saved by itself or after a tap, and why a transfer paused or stopped, from a fixed list (for example "connection lost" or "Wi-Fi lost"), whether the headset's screen was on and BeamDrop was in front when it paused, and roughly how much had arrived when it stopped to the nearest tenth (for example "50%");</li>
+    <li>how a session ended and how far it got (for example nobody connected, or all files arrived), that offered files were not saved, and once, your first finished transfer with roughly how long after first opening BeamDrop it came;</li>
     <li>where files you offered to your phone were chosen (your captures, the file picker, another app's Share, Files, or the "new screenshot" offer) and roughly how many (for example "up to 5");</li>
     <li>that text or a link arrived, was sent, was copied or was opened: only that it happened, never the text or the link;</li>
     <li>in Files: that the Biggest or Trash tab was opened, that a search was made (never what you searched for), and that a file was renamed, moved, deleted, put back or removed for good, or the trash emptied (never which file);</li>
-    <li>problems: the headset had no Wi-Fi, a VPN was in the way, a session could not start, or a file did not fit;</li>
+    <li>that a file was opened from BeamDrop: what sort it was (for example "video", "PDF" or "spreadsheet"), whether from Files or from the recent transfers, and whether it could be shown, went to another app or could not be opened (never which file);</li>
+    <li>problems: the headset had no Wi-Fi, the connection tips were shown because nobody had connected, a VPN was in the way, a session could not start, or a file did not fit;</li>
     <li>whether the "new screenshot" offer was shown or put away, access to all files was switched on, the remembered devices were forgotten, the welcome pages were shown again, and dark mode was switched on or off;</li>
-    <li>the rating request: that it was shown (and whether for the first or the second time), whether "Rate BeamDrop" or "Not now" was chosen or it was closed without choosing, whether the Store's rating window or the Store page then opened, and "Rate BeamDrop" chosen in Settings. Whether you then rate, and what you write, is between you and the Store: BeamDrop is not told.</li>
+    <li>the rating request: that it was shown (and whether for the first or the second time), how many stars you selected, whether "Rate on the Store" or "Not now" was chosen or it was closed without choosing, whether the feedback screen was opened and whether sending it worked (never what you wrote), whether the Store's rating window or the Store page then opened, and "Rate BeamDrop" chosen in Settings. Whether you then rate in the Store, and what you write there, is between you and the Store: BeamDrop is not told.</li>
   </ul>
-  <p>These counts are collected for us by Google Firebase Analytics, a service of Google Ireland Limited and Google LLC, which acts on our instructions. With the counts, Firebase also receives technical information that any app sends when it contacts a service: a random installation ID made for BeamDrop on your headset (it is not your Meta account and not an advertising ID), the app version, the headset model and system version, the language, the approximate country worked out from the internet address (the address itself is not stored), and the time. BeamDrop has switched off the advertising ID, the device ID and advertising personalisation. We do not use the numbers for advertising and do not sell or share them.</p>
-  <p>Our lawful basis is your consent. Firebase keeps this information for up to 14 months; the information may be processed outside the United Kingdom and the European Economic Area under Google's standard contractual safeguards. Google's own explanation is at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
-  <p><strong>Changing your mind.</strong> Open Settings in BeamDrop and turn off "Share anonymous usage numbers". BeamDrop stops at once, discards anything not yet sent, and resets the installation ID. To have numbers already sent removed, write to us at the address below.</p>
+  <p>These counts are collected for us by Google Firebase Analytics, a service of Google Ireland Limited and Google LLC, which acts on our instructions. Firebase also records a few things by itself whenever the numbers are on: that BeamDrop was opened for the first time, that it was opened again, roughly how long it was in use, and that BeamDrop or the headset's system was updated. With the counts, Firebase also receives technical information that any app sends when it contacts a service: a random installation ID made for BeamDrop on your headset (it is not your Meta account and not an advertising ID), the app version, the headset model and system version, the language, the approximate country worked out from the internet address (the address itself is not stored), and the time. BeamDrop has switched off the advertising ID, the device ID and advertising personalisation. We do not use the numbers for advertising and do not sell or share them.</p>
+  <p>Our lawful basis is our legitimate interest in understanding how BeamDrop is used and improving it. You have the right to object: turn the numbers off in Settings, or write to us. Firebase keeps this information for up to 14 months; the information may be processed outside the United Kingdom and the European Economic Area under Google's standard contractual safeguards. Google's own explanation is at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+  <p><strong>Turning them off.</strong> Open Settings in BeamDrop and turn off "Share anonymous usage numbers". BeamDrop stops at once, discards anything not yet sent, and resets the installation ID. Numbers already sent stay with Firebase until it deletes them, after 14 months at most. They carry only the old random ID, which BeamDrop does not show and we cannot match to a person, so we cannot pick out and remove one person's numbers.</p>
+
+  <h2>Feedback you send us</h2>
+  <p>When BeamDrop asks you to rate it, you can tell us what went wrong or what could be better. Nothing is sent until you select "Send", and you need no account. We then receive:</p>
+  <ul>
+    <li>the stars you selected, the topics you marked and the words you wrote;</li>
+    <li>the time, the version of BeamDrop, the headset model and its system version;</li>
+    <li>the last kind of transfer problem BeamDrop noticed, if any, from a fixed list (for example "Wi-Fi lost").</li>
+  </ul>
+  <p>We do not receive your files, their names, your name or your Meta account. Please do not write private details in the box. As we do not ask who you are, we cannot reply to feedback; to get an answer, write to us at the address below.</p>
+  <p>We use feedback only to find and fix problems and improve BeamDrop. Our lawful basis is our legitimate interest in doing so. It is stored for us in Google Cloud Firestore, a service of Google Ireland Limited and Google LLC, which acts on our instructions and, like any internet service, sees the internet address it is sent from; we do not store that address with your feedback. The information may be processed outside the United Kingdom and the European Economic Area under Google's standard contractual safeguards. If your headset is offline when you select "Send", your message waits on the headset for up to 30 days and is sent when BeamDrop can reach the internet. We delete feedback within 14 months. Feedback works separately from the usage numbers: it is sent when you select "Send", also if the numbers are turned off.</p>
 
   <h2>How your files travel</h2>
   <p>When you start a transfer, BeamDrop opens a small web page server on your headset that can only be reached on your local network. Your phone or computer connects to it with a web browser, and the files travel directly between the two devices over your Wi-Fi.</p>
@@ -108,7 +125,7 @@
     </tr>
     <tr>
       <td>Your settings</td>
-      <td>For example dark or light appearance, and whether you have seen the welcome screens.</td>
+      <td>For example dark or light appearance, whether you have seen the welcome screens, when you first opened BeamDrop, and whether a transfer has finished.</td>
       <td>Uninstall BeamDrop, or clear its data in your headset's settings.</td>
     </tr>
   </table>
@@ -132,17 +149,17 @@
   <p>If BeamDrop offers an optional purchase, the purchase is handled entirely by Meta through the Meta Horizon Store. We never see your payment details. To unlock what you bought, BeamDrop asks Meta's platform service on your headset whether you own the app and the purchase. BeamDrop does not send that answer to us or to anyone else. Meta's handling of your account and payment information is covered by <a href="https://www.meta.com/legal/privacy-policy/">Meta's own privacy policy</a>.</p>
 
   <h2>Other companies</h2>
-  <p>BeamDrop contains no advertising software. It contains Google Firebase Analytics, which stays switched off unless you choose to share anonymous usage numbers, as described above. Meta, as the maker of your headset and operator of the Store, may collect information about the apps you install and use under its own privacy policy; that is separate from BeamDrop and outside our control.</p>
+  <p>BeamDrop contains no advertising software. It contains Google Firebase Analytics, which sends the usage numbers described above unless you turn them off, and it sends feedback to Google Cloud Firestore when you select "Send". Meta, as the maker of your headset and operator of the Store, may collect information about the apps you install and use under its own privacy policy; that is separate from BeamDrop and outside our control.</p>
 
   <h2>Children</h2>
-  <p>BeamDrop is a general utility and is not directed at children under 13. We do not knowingly collect personal data from children. Anonymous usage numbers are shared only after a yes in the app, and contain no name, account or contact details.</p>
+  <p>BeamDrop is a general utility and is not directed at children under 13. We do not knowingly collect personal data from children. The usage numbers contain no name, account or contact details, and can be turned off in Settings.</p>
 
   <h2>Your rights, and deleting your data</h2>
-  <p>Unless you chose to share anonymous usage numbers, we hold no data about you at all. If you did, the numbers are tied only to a random installation ID, not to your name or account; you can stop them in Settings, and you can ask us to delete what was sent. Everything else BeamDrop stores is on your own devices, and you can remove it at any time as described above: delete files in the file manager, select "Forget all trusted devices" in Settings, clear the cookie in your browser, or uninstall BeamDrop.</p>
+  <p>The usage numbers are tied only to a random installation ID, not to your name or account; you can stop them in Settings. As we cannot tell whose numbers are whose, we cannot find yours among them; they are deleted after 14 months at most. Feedback you sent carries nothing that tells us who you are; to have it deleted, tell us roughly when you sent it and what it said. We hold no other data about you. Everything else BeamDrop stores is on your own devices, and you can remove it at any time as described above: delete files in the file manager, select "Forget all trusted devices" in Settings, clear the cookie in your browser, or uninstall BeamDrop.</p>
   <p>If you have a question or a request about your data, write to <a href="mailto:sales@orderecm.com">sales@orderecm.com</a> and we will reply. If you are in the United Kingdom or the European Economic Area you also have the right to complain to your data protection authority; in the UK that is the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
   <h2>Changes to this policy</h2>
-  <p>If BeamDrop ever changes in a way that affects your privacy, for example by adding an optional online feature, we will update this page before that version is released and change the date at the top. A future feature will never be switched on for you without telling you first.</p>
+  <p>If BeamDrop ever changes in a way that affects your privacy, for example by adding an optional online feature, we will update this page before that version is released and change the date at the top. This page is where such a change is announced: BeamDrop itself may not ask or tell you first, as with the usage numbers from version 1.0.4.</p>
 
   <footer>
     <p>BeamDrop is published by OrderECM LTD.</p>
